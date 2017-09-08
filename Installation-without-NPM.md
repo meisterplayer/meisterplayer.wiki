@@ -1,9 +1,7 @@
-Meister Web Player
-====
 
 Awesome, feature-rich, fast, easy to use and plugable JavaScript web player - version v5.1.1.
 
-This is the compiled free version of Meisterplayer, called `Meister Woodstock`. It's free to be used in non-commercial websites. If you just want a lean-mean and simple to implement videoplayer for your website; *this is it*. 
+This document concerns the compiled free version of Meisterplayer, called `Meister Woodstock`. It's free to be used in non-commercial websites. If you just want a lean-mean and simple to implement videoplayer for your website; *this is it*. 
 
 We also offer a Wordpress-plugin, so if you are running your website on Wordpress, head over to [https://wordpress.org/plugins/meister-player/](https://wordpress.org/plugins/meister-player/) to download it, or search from `wp-admin->plugins->add new plugin`. Check out the installation guide for more information : [https://wordpress.org/plugins/meister-player/#installation](https://wordpress.org/plugins/meister-player/#installation). 
 
