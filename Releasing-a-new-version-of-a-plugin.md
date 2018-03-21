@@ -1,4 +1,3 @@
-# Releasing a new version of a plugin
 
 Steps to have a new version of your plugin released:
 1. Create a PR to have your changes rebased onto develop
