@@ -2,7 +2,7 @@
 Steps to have a new version of your plugin released:
 1. Create a PR to have your changes rebased onto develop
 2. If approved; rebase onto develop
-3. Use `gulp bump-version` to change the version (patch, according to semver). Please note; if you need a minor or major release bump you should change version by hand (for now)
+3. Use `gulp bump-version` to change the version (patch, according to semver). _Please note; if you need a minor or major release bump you should change version by hand (for now)_
 4. Create a changelog; `gulp changelog`
 5. Create a build;
 ```
