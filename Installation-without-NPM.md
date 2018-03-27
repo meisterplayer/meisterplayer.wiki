@@ -1,5 +1,5 @@
 
-Awesome, feature-rich, fast, easy to use and plugable JavaScript web player - version v5.1.1.
+Awesome, feature-rich, fast, easy to use and plugable JavaScript web player - version v5.2.3.
 
 This document concerns the compiled free version of Meisterplayer, called `Meister Woodstock`. It's free to be used in non-commercial websites. If you just want a lean-mean and simple to implement videoplayer for your website; *this is it*. 
 
